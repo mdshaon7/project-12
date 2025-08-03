@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #222831;
+}
+header{  
+    padding: 48px 0;
+    border-bottom:1px solid rgba(238, 238, 238,10%);
+}
+.container{
+    width: 1248px;
+    margin: 0 auto;
+}
+ header nav .nav-wrapper{
+    display: flex;
+    justify-content: space-between; 
+}
+a{
+    color: white;
+}
+header nav ul li {
+    display: inline-block;
+    margin-left: 48px;
+}
+header nav ul li a{
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+/*------------- header part end ------------*/
+/*-------------- hero part start------------ */
+#heropart {
+    margin-top: 163px;
+}
+#heropart .left{
+    position: relative;
+    margin-top: 39px;
+}
+/* #heropart .right{
+   
+} */
+#heropart .herowrapper {
+    display: flex;
+    justify-content: space-between;
+}
+#heropart .left h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    color: #EEEEEE;
+    line-height: 96px;
+    margin-bottom: 48px;
+
+}
+#heropart .left h1 span{
+    font-family: "Poppins", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    color: #00ADB5;
+
+}
+#heropart .left button{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700px;
+    background-color: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    color: #EEEEEE;
+    padding: 10px 32px;
+    text-shadow:0px 4px 4px rgba(0, 0, 0,50%) ;
+    transition: .4s;
+    margin-right: 24px;
+}
+#heropart .left button:hover{
+    background-color: rgba(57, 62, 70,75%);
+}
+#heropart .left img{
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+#heropart .hero-text{
+    margin-left: 86px;
+}
+/*-------------- hero part end------------ */
+/*-------------- about part start------------ */
+#about .left{
+    width: 50%;
+    margin-left: 96px;
+    position: relative;
+}
+#about .right{
+    width: 50%;
+    margin-top: 48px;
+}
+ .aboutwrapper{
+    display: flex;
+    margin-top: 96px;
+}
+#about .left .about-img1{
+    margin-bottom: 74px;
+}
+#about .left h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 64px;
+    line-height: 100%;
+    color:#FFFFFF ;
+    padding-bottom: 23px;
+}
+#about .left h2 span{
+    color: #00ADB5;
+}
+.aboutwrapper .left p{
+  font-family: "Poppins", sans-serif;
+  width: 389px;
+  font-weight: 400;
+  font-size: 18px;
+  color: #EEEEEE;
+}
+.aboutwrapper .left p span{
+    font-weight: 700;
+}
+#about .left .about-img2{
+    position: absolute;
+    left: 400px;
+    top: 100px;
+}
+#about .left .img-bottom{
+    margin-left: 157px;
+    margin-top: 65px;
+}
+
+#about .right .about-img3{
+    position: absolute;
+
+}
+#about .right .image-last{
+    position: relative;
+    top: 223px;
+    left: 108px;
+}
+
+
+/*-------------- about part end------------ */
+/* --------------project part sartt ---------- */
+#project {
+    margin-top: 132px;
+    padding: 268px 0;
+    background:url(../images/bg.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 132px;
+}
+
+
+
+#project h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 64px;
+    line-height: 100%;
+    color:#FFFFFF ;
+    padding-bottom: 23px;
+    margin-bottom: 16px;
+}
+#project  h2 span{
+    color: #00ADB5;
+}
+#project  ul{
+    display: flex;
+    gap: 26px;
+}
+#project  ul li {
+    list-style: none;
+}
+#project  ul li button {
+    background: rgba(57, 62, 70, 55%);
+    border: none;
+    padding: 10px 32px;
+    color: #EEEEEE;
+    border-radius: 24px;
+   font-family: "Poppins", sans-serif;
+   text-shadow: 2px 2px 2px black;
+   font-size: 18px;
+   font-weight: 700;
+   transition: .4s;
+
+
+}
+#project  ul li button:hover {
+    background:#00ADB5 ;
+
+}
+#project .project_img_wrapper{
+    display: flex;
+    gap: 48px;
+    margin-top: 48px;
+
+}
+
+
+
+
+
+
+
+/* --------------project part end ------------ */
+
+/* --------------contact part start ------------ */
+#contact .contact_wrapper {
+    display: flex;
+}
+#contact .left {
+   
+   
+}
+#contact .right {
+    
+}
+#contact .contact_wrapper .left h2 {
+     font-family: "Poppins", sans-serif;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 80px;
+    color:#FFFFFF ;
+  
+}
+#contact .contact_wrapper .left h2 span {
+
+     color: #00ADB5;
+}
+#contact .right form label {
+         font-family: "Poppins", sans-serif;
+         font-size: 18px;
+         font-weight: 700;
+         color: #EEEEEE;
+
+}
+#contact .right form input {
+    width: 288px;
+    background: #393E46 50%;
+    border: none;
+    padding: 16px 0;
+    padding-left: 24px;
+    border-radius: 16px;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #EEEEEE;
+    margin-top: 10px;
+
+    
+}
+#contact .contact_form_wrapper{
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+#contact  textarea {
+    width: 600px;
+    background: #393E46 50%;
+     font-family: "Poppins", sans-serif;
+    font-size: 18px;
+     font-weight: 700;
+    color: #EEEEEE;
+     padding: 16px 0;
+    padding-left: 24px;
+    border-radius: 16px;
+    border: none;
+    margin-top: 10px
+
+}
+#contact button {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700px;
+    background-color: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    color: #EEEEEE;
+    padding: 10px 32px;
+    text-shadow:0px 4px 4px rgba(0, 0, 0,50%) ;
+    transition: .4s;
+    margin-top: 32px;
+
+}
+#contact button i{
+    margin-left: 10px;
+}
+/* --------------contact part end ------------ */
+/* --------------footer part start ------------ */
+
+
+footer .footer_wraper {
+    margin-top: 100px;
+    
+   
+}
+footer .footer_wraper ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 48px;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    color:  rgba(238, 238, 238, 0.784);
+
+}
+footer .footer_wraper ul li a{
+    text-decoration: none;
+}
+footer .footer_wraper ul i {
+    margin-right: 10px;
+       
+
+}
+footer .link_wraper {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 38px;
+    margin-bottom: 167px;
+  
+}
+footer p {
+    text-align: end;
+    margin-bottom: 20px;
+    margin-right: 96px;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    color: rgb(255, 255, 255, 50%);
+
+}
+
+/* --------------footer part end ------------ */
