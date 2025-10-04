@@ -7,10 +7,10 @@ body{
 }
 header{  
     padding: 48px 0;
-    border-bottom:1px solid rgba(238, 238, 238,10%);
+    border-bottom:1px solid rgba(238, 238, 238, 0.63);
 }
 .container{
-    width: 1248px;
+    max-width:  1248px;
     margin: 0 auto;
 }
  header nav .nav-wrapper{
@@ -78,11 +78,10 @@ header nav ul li a{
 #heropart .left button:hover{
     background-color: rgba(57, 62, 70,75%);
 }
-#heropart .left img{
-    position: absolute;
-    top: 50px;
-    left: 0;
+#heropart .right {
+    width: 100%;
 }
+
 #heropart .hero-text{
     margin-left: 86px;
 }

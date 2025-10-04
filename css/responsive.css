@@ -1,0 +1,306 @@
+@media (min-width: 320px) and (max-width:575px){
+header {
+    padding: 25px 0;
+} 
+header nav .nav-wrapper {
+    justify-content: normal;
+} 
+header nav ul li {
+    margin-left: 7px;
+}
+header nav ul li a {
+    font-size: 14px;
+}
+.nav-wrapper img{
+    width:80px;
+}
+#heropart {
+    margin-top: 80px;
+}
+#heropart .herowrapper {
+    display: block;
+}
+#heropart .left h1 {
+    font-size: 54px;
+    max-width: 10rem;
+    line-height: 57px;
+}
+#heropart .left h1 span {
+    font-size: 55px;
+}
+#heropart .hero-text {
+    margin-left: 25px;
+}
+#heropart .left button {
+    font-size: 16px;
+    font-weight: 700;
+            padding: 5px 10px;
+    margin-right: 7px;
+}
+.aboutwrapper {
+    display: block;
+    margin-top: 0;
+}
+#about .left {
+    margin-left: 15px;
+}
+#about .left h2 {
+    font-size: 40px;
+}
+.aboutwrapper .left p {
+   width: 120%;
+    font-size: 14px;
+}
+#about .left .img-bottom {
+    margin-left: 57px;
+    margin-top: 35px;
+    width: 120px;
+}
+#about .left .about-img2 {
+    left: 200px;
+}
+#about .right .image-last {
+    position: relative;
+    top: 0;
+    left: 0px;
+
+}
+
+#project {
+    margin: 132px 0;
+    padding: 0;
+    background-position: center;
+}
+#project h2 {
+    font-size: 34px;
+    margin-bottom: 0;
+    padding-bottom: 17px;
+}
+#project  ul {
+    gap: 5px;
+}
+#project  ul li button {
+    padding: 6px 17px;
+    font-size: 14px;
+}
+#project .project_img_wrapper {
+            display: grid;
+        grid-template-columns: auto;
+    margin-top: 5px;
+}
+#project .project_img_wrapper img{
+    width:100%;
+}
+#contact .contact_wrapper {
+    display: block;
+}
+#contact .contact_wrapper .left h2 {
+    font-size: 25px;
+    line-height: 50px;
+}
+.contact_wrapper .left img{
+    width: 120px;
+}
+#contact .right form input {
+    padding: 11px 0;
+    padding-left: 18px;
+    font-size: 16px;
+    margin-top: 7px;
+     width: 90%;
+}
+#contact .contact_form_wrapper {
+    display: block;
+}
+#contact  textarea {
+          width: 90%;
+
+    font-size: 16px;
+    padding: 15px 0;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+#contact button {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 20px;
+}
+footer .link_wraper {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+footer p {
+    text-align: left;
+    margin-bottom: 20px;
+    margin-right: 0;
+    font-size: 15px;
+}
+footer .footer_wraper ul {
+    display: block;
+    font-size: 14px;
+}
+#heropart .right img{
+    width: 100%;
+}
+#about .right .about-img3 {
+    position: absolute;
+    width: 100%;
+}
+#about .right img{
+        width: 170%;
+}
+    
+}
+@media (min-width: 576px) and (max-width:776px){
+header {
+    padding: 25px 0;
+} 
+header nav .nav-wrapper {
+    justify-content: normal;
+} 
+header nav ul li {
+    margin-left: 7px;
+}
+header nav ul li a {
+    font-size: 14px;
+}
+.nav-wrapper img{
+    width:80px;
+}
+#heropart {
+    margin-top: 80px;
+}
+#heropart .herowrapper {
+    display: block;
+}
+#heropart .left h1 {
+    font-size: 54px;
+    max-width: 10rem;
+    line-height: 57px;
+}
+#heropart .left h1 span {
+    font-size: 55px;
+}
+#heropart .hero-text {
+    margin-left: 25px;
+}
+#heropart .left button {
+    font-size: 16px;
+    font-weight: 700;
+            padding: 5px 10px;
+    margin-right: 7px;
+}
+.aboutwrapper {
+    display: block;
+    margin-top: 0;
+}
+#about .left {
+    margin-left: 15px;
+}
+#about .left h2 {
+    font-size: 40px;
+}
+.aboutwrapper .left p {
+   width: 120%;
+    font-size: 14px;
+}
+#about .left .img-bottom {
+    margin-left: 57px;
+    margin-top: 35px;
+    width: 120px;
+}
+#about .left .about-img2 {
+    left: 200px;
+}
+#about .right .image-last {
+    position: relative;
+    top: 0;
+    left: 0px;
+
+}
+
+#project {
+    margin: 132px 0;
+    padding: 0;
+    background-position: center;
+}
+#project h2 {
+    font-size: 34px;
+    margin-bottom: 0;
+    padding-bottom: 17px;
+}
+#project  ul {
+    gap: 5px;
+}
+#project  ul li button {
+    padding: 6px 17px;
+    font-size: 14px;
+}
+#project .project_img_wrapper {
+            display: grid;
+        grid-template-columns: auto;
+    margin-top: 5px;
+}
+#project .project_img_wrapper img{
+    width:100%;
+}
+#contact .contact_wrapper {
+    display: block;
+}
+#contact .contact_wrapper .left h2 {
+    font-size: 25px;
+    line-height: 50px;
+}
+.contact_wrapper .left img{
+    width: 120px;
+}
+#contact .right form input {
+    padding: 11px 0;
+    padding-left: 18px;
+    font-size: 16px;
+    margin-top: 7px;
+     width: 90%;
+}
+#contact .contact_form_wrapper {
+    display: block;
+}
+#contact  textarea {
+          width: 90%;
+
+    font-size: 16px;
+    padding: 15px 0;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+#contact button {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 20px;
+}
+footer .link_wraper {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+footer p {
+    text-align: left;
+    margin-bottom: 20px;
+    margin-right: 0;
+    font-size: 15px;
+}
+footer .footer_wraper ul {
+    display: block;
+    font-size: 14px;
+}
+#heropart .right img{
+    width: 100%;
+}
+#about .right .about-img3 {
+    position: absolute;
+    width: 100%;
+}
+#about .right img{
+        width: 170%;
+}
+    
+}
